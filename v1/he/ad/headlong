@@ -1,0 +1,19 @@
+{
+  "category": "",
+  "contact": "",
+  "description": "HTTP client and server",
+  "keywords": ["http", "network", "web"],
+  "name": "headlong",
+  "releases": [{
+                 "dependencies": ["command-line-parser@3.1.1", "sockets@0.2.1",
+                                  "strings@1.2.0", "time@0.3.1",
+                                  "uncommon-dylan@1.0.0"],
+                 "deps": ["command-line-parser@3.1.1", "sockets@0.2.1",
+                          "strings@1.2.0", "time@0.3.1",
+                          "uncommon-dylan@1.0.0"],
+                 "dev-dependencies": ["sphinx-extensions", "testworks"],
+                 "license": "Unknown",
+                 "url": "https://github.com/cgay/headlong",
+                 "version": "0.1.0"
+               }]
+}
